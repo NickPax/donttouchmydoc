@@ -71,7 +71,7 @@ change is significant: tell the user, and update the CSP at the same time.
 
 Current allow-lists:
 - script-src: `'self' 'unsafe-inline' https://static.cloudflareinsights.com`
-- font-src: `'self' https://fonts.gstatic.com https://cdn.jsdelivr.net`
+- font-src: `'self'` (fonts self-hosted in `public/fonts/`)
 - connect-src: `'self' https://cloudflareinsights.com`
 - When ads go live, script-src needs `https://pagead2.googlesyndication.com`
   and more (googleads host is noisy; expand carefully).
